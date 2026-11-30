@@ -1,0 +1,36 @@
+/*
+ * next/image always renders width and height attributes. Where the section styles size
+ * only one side, release the other side so the aspect ratio is preserved.
+ */
+.logo,
+.scrible img,
+.skillsmainchildsec img,
+.sideimgdiv img,
+.copyrightsdiv img,
+.centerimgfooter img {
+    width: auto;
+}
+
+.linkitems img,
+.leftsidepersonimage img,
+.rightmyimage .img-box .img-item img {
+    height: auto;
+}
+
+/* Strips native button chrome from icon-only controls. */
+.icon-button {
+    background: none;
+    border: 0;
+    color: inherit;
+}
+
+.status-page {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 40px 20px;
+    text-align: center;
+}

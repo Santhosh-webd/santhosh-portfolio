@@ -1,0 +1,257 @@
+.mainhomediv {
+  background-color: #2A0F17;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leftsideimage {
+  position: absolute;
+  background-color: #F3961C;
+  left: 0;
+  width: 55px;
+  border-top-right-radius: 120px;
+  border-bottom-right-radius: 120px;
+  /* border-radius: 100px; */
+}
+
+.linkitems {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  padding: 40px 0px 40px 5px;
+}
+
+.bothmaindiv {
+  display: flex;
+  /* justify-content: space-around; */
+  gap: 80px;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.mainheadingherosec h3 {
+  /* font-family: "Sansita One"; */
+  font-size: 25px;
+  letter-spacing: 2px;
+  /* font-weight: 400; */
+  color: #cccccc;
+  margin-bottom: 8px;
+  font-family: var(--font-playfair), serif;
+  /* font-family: "Roboto Slab", serif; */
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.mainheadingherosec h1 {
+  /* font-family: var(--font-dm-sans), sans-serif; */
+font-family: var(--font-poppins), sans-serif;
+  /* font-optical-sizing: auto; */
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-style: normal;
+  color: #fff;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.mainheadingherosec h2 {
+  font-family: var(--font-sora), sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: #F3961C;
+  font-size: 36px;
+  /* letter-spacing: 1px; */
+  margin-bottom: 10px;
+}
+
+.mainheadingherosec p {
+  color: #fff;
+  font-size: 16px;
+  padding-bottom: 2px;
+  font-family: var(--font-poppins), sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+.downloadbutton {
+  background-color: #F3961C;
+  color: #2B2B2B;
+  padding: 12px 28px;
+  font-weight: 600;
+  font-size: 17px;
+  border-radius: 25px;
+  margin-top: 25px;
+  outline: none;
+  letter-spacing: normal;
+  border: none;
+  font-family: var(--font-work-sans), sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  cursor: pointer;
+   transition: all 0.3s ease;
+}
+.downloadbutton:hover{
+  background-color: #FAF4F5;
+  color: #2A0F17;
+  transform: translateY(-2px);
+}
+.rightmyimage .img-box {
+  position: relative;
+  width: 30vw;
+  height: 30vw;
+  /* background: red; */
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.rightmyimage .img-box::before,
+.rightmyimage .img-box::after {
+  content: "";
+  position: absolute;
+  width: 525px;
+  height: 500px;
+  /* background: #F3961C; */
+
+  background: conic-gradient(transparent, transparent, transparent, #fff);
+  transform: rotate(0deg);
+  animation: rotate-border 10s linear infinite;
+}
+
+.rightmyimage .img-box::after {
+  animation-delay: -5s;
+}
+
+@keyframes rotate-border {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.rightmyimage .img-box .img-item {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* background: #F3961C; */
+  background: #F4F0EB;
+  border: .1px solid #2A0F17;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.rightmyimage .img-box .img-item img {
+  position: absolute;
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  top: 30px;
+  /* mix-blend-mode: lighten; */
+}
+
+
+@media (max-width: 1024px) {
+  .mainhomediv {
+    height: auto;
+    padding: 60px 70px;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 50px;
+  }
+  .bothmaindiv {
+    flex-direction: row;
+    gap: 30px;
+    padding-left: 0;
+  }
+  .mainheadingherosec h1 {
+    font-size: 38px;
+  }
+  .mainheadingherosec h2 {
+    font-size: 28px;
+  }
+  .mainheadingherosec h3 {
+    font-size: 20px;
+  }
+  .mainheadingherosec p {
+    font-size: 15px;
+  }
+  .downloadbutton {
+    font-size: 16px;
+    padding: 12px 28px;
+  }
+  .rightmyimage .img-box {
+    width: 30vw;
+    height: 30vw;
+  }
+  .rightmyimage .img-box::before,
+  .rightmyimage .img-box::after {
+    width: 450px;
+    height: 450px;
+  }
+  .leftsideimage {
+    width: 45px;
+  }
+  .linkitems {
+    width: 35px;
+    padding: 30px 0px 30px 5px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainhomediv {
+    padding: 50px 50px;
+  }
+  .bothmaindiv{
+    flex-direction: column;
+    text-align: center;
+  }
+  .mainheadingherosec h1 {
+    font-size: 30px;
+  }
+  .mainheadingherosec h2 {
+    font-size: 22px;
+  }
+  .mainheadingherosec h3 {
+    font-size: 18px;
+  }
+  .mainheadingherosec p {
+    font-size: 12px;
+  }
+  .downloadbutton {
+    font-size: 14px;
+    padding: 10px 24px;
+  }
+  .rightmyimage .img-box {
+    width: 45vw;
+    height: 45vw;
+  }
+  .rightmyimage .img-box::before,
+  .rightmyimage .img-box::after {
+    width: 280px;
+    height: 280px;
+  }
+  .leftsideimage {
+    width: 35px;
+    top: 230px;
+  }
+  .linkitems {
+    width: 30px;
+    padding: 20px 0px 20px 3px;
+    gap: 15px;
+  }
+}
